@@ -1,0 +1,23 @@
+name: Bug report
+description: Something doesn't work as described
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. …\n2. …"
+  - type: input
+    id: version
+    attributes:
+      label: Formula, its version, and your macOS and Homebrew versions
+      placeholder: "juice 0.1.2, macOS 15.2, Homebrew 4.5"
+    validations:
+      required: true
