@@ -35,6 +35,7 @@ brew install juice ghosts loud
 | [`loud`](https://github.com/monsefknk/Loud) | Measures loudness like streaming services do: LUFS, loudness range and true peak, with platform verdicts |
 | [`juice`](https://github.com/monsefknk/Juice) | Your MacBook's battery and charger in plain words: health, cycles, why it isn't charging, real watts |
 | [`ghosts`](https://github.com/monsefknk/Ghosts) | What runs in the background on your Mac, and the launch agents that deleted apps left behind |
+| [`swatch`](https://github.com/monsefknk/Swatch) | The dominant colours of any image in your terminal, or as CSS, SwiftUI or JSON |
 
 ## Usage
 
